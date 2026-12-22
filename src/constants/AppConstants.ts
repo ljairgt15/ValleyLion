@@ -4,7 +4,7 @@ export class AppConstants {
     public static readonly FACEBOOK_URL: string = "https://www.facebook.com/leones.oyambarillo";
     public static readonly INSTAGRAM_URL: string = "https://www.instagram.com/leones.oyambarillo";
     public static readonly TIKTOK_URL: string = "https://www.tiktok.com/@leones.oyambarillo";
-    public static readonly ACADEMY_NAME: string = "Academia Formativa de Fútbol Leones del Valle";
+    public static readonly ACADEMY_NAME: string = "Academia Formativa de Fútbol León Andino FC";
     public static readonly GMAIL: string = "leonesdelvalle.admn@gmail.com";
 
    

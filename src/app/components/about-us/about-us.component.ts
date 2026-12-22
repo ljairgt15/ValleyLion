@@ -18,7 +18,7 @@ export class AboutUsComponent implements OnInit {
     },
     {
       title: 'Integridad',
-      description: 'Promovemos la honestidad y la coherencia en cada acción. En Leones del Valle, buscamos formar personas que actúen con rectitud y principios en todas las áreas de su vida.',
+      description: 'Promovemos la honestidad y la coherencia en cada acción. En León Andino FC, buscamos formar personas que actúen con rectitud y principios en todas las áreas de su vida.',
       iconUrl: 'assets/nosotros/integridad.png'
     },
     {
@@ -28,7 +28,7 @@ export class AboutUsComponent implements OnInit {
     },
     {
       title: 'Excelencia',
-      description: 'Buscamos formar jugadores que aspiren a la mejora constante, no solo en lo deportivo, sino también en su desarrollo personal. En Leones del Valle, excelencia significa dar siempre el máximo esfuerzo y superar los límites día a día.',
+      description: 'Buscamos formar jugadores que aspiren a la mejora constante, no solo en lo deportivo, sino también en su desarrollo personal. En León Andino FC, excelencia significa dar siempre el máximo esfuerzo y superar los límites día a día.',
       iconUrl: 'assets/nosotros/excelencia.png'
     },
     {
@@ -38,7 +38,7 @@ export class AboutUsComponent implements OnInit {
     },
     {
       title: 'Trabajo en Equipo',
-      description: 'El fútbol es un deporte colectivo, y en Leones del Valle promovemos la colaboración, la comunicación y el apoyo mutuo como herramientas fundamentales para alcanzar el éxito tanto dentro como fuera del campo.',
+      description: 'El fútbol es un deporte colectivo, y en León Andino FC promovemos la colaboración, la comunicación y el apoyo mutuo como herramientas fundamentales para alcanzar el éxito tanto dentro como fuera del campo.',
       iconUrl: 'assets/nosotros/equipo.png'
     },
     {
