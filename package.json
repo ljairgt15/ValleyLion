@@ -6,7 +6,10 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "gallery:sync": "node scripts/generate-gallery.js",
+    "prestart": "npm run gallery:sync",
+    "prebuild": "npm run gallery:sync"
   },
   "private": true,
   "dependencies": {

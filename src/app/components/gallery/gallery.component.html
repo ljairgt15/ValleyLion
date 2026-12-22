@@ -1,5 +1,55 @@
-<div class="gallery-container">
-    <div class="gallery-item" *ngFor="let image of images">
-        <img [src]="image.url" [alt]="image.alt" />
+<section class="container py-4">
+  <!-- Filtros de conjuntos (solo aparecen si creas subcarpetas en assets/gallery) -->
+  <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" *ngIf="categories.length > 0">
+    <button
+      *ngFor="let cat of categories"
+      type="button"
+      class="btn btn-sm rounded-pill px-3"
+      [ngClass]="selectedCategory === cat ? 'btn-dark' : 'btn-outline-dark'"
+      (click)="selectCategory(cat)">
+      {{ cat }}
+    </button>
+  </div>
+
+  <!-- Grilla de imágenes -->
+  <div class="gallery-container">
+    <div
+      class="gallery-item"
+      *ngFor="let image of visibleImages; let i = index; trackBy: trackByUrl"
+      (click)="openLightbox(i)">
+      <img
+        [src]="image.url"
+        [alt]="image.alt"
+        loading="lazy"
+        decoding="async" />
     </div>
+  </div>
+
+  <!-- Botón cargar más -->
+  <div class="text-center mt-4" *ngIf="hasMore">
+    <button type="button" class="btn btn-outline-dark px-4" (click)="loadMore()">
+      Cargar más fotos ({{ filteredImages.length - visibleCount }} restantes)
+    </button>
+  </div>
+</section>
+
+<!-- Visor ampliado (Lightbox) -->
+<div class="lightbox-backdrop" *ngIf="selectedIndex !== null" (click)="closeLightbox()">
+  <button type="button" class="lightbox-btn lightbox-close" (click)="closeLightbox()" aria-label="Cerrar">
+    <i class="bi bi-x-lg"></i>
+  </button>
+
+  <button type="button" class="lightbox-btn lightbox-prev" (click)="navigateLightbox(-1, $event)" aria-label="Anterior">
+    <i class="bi bi-chevron-left"></i>
+  </button>
+
+  <img
+    class="lightbox-img"
+    [src]="filteredImages[selectedIndex].url"
+    [alt]="filteredImages[selectedIndex].alt"
+    (click)="$event.stopPropagation()" />
+
+  <button type="button" class="lightbox-btn lightbox-next" (click)="navigateLightbox(1, $event)" aria-label="Siguiente">
+    <i class="bi bi-chevron-right"></i>
+  </button>
 </div>
