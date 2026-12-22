@@ -10,7 +10,7 @@
     "gallery:sync": "node scripts/generate-gallery.js",
     "prestart": "npm run gallery:sync",
     "prebuild": "npm run gallery:sync",
-    "gallery:optimize": "node scripts/optimize-gallery.js && npm run gallery:sync",
+    "gallery:optimize": "node scripts/optimize-gallery.js && npm run gallery:sync"
   },
   "private": true,
   "dependencies": {
