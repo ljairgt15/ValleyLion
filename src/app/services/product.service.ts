@@ -6,8 +6,8 @@ import { Product } from '../models/product';
 })
 export class ProductService {
   private products: Product[] = [
-    { id: 1, name: 'Gorra oficial León Andino FC', price: 7, category: 'Accesorios', imageUrl: 'assets/store/gorra.jpg', sizeOptions: ['XS', 'S', 'M', 'L', 'XL'], description: 'Gorra oficial temprada 2024-2025', genre:'A',equipmentType:'PRIMERA', relevance:1},
-    { id: 2, name: 'Camiseta Primera Equipación', price: 15, category: 'Camisetas', imageUrl: 'assets/store/camisetas-padres.jpg', sizeOptions: ['XS', 'S', 'M', 'L', 'XL'], description: 'Camiseta para papitos 2024-2025', genre:'A',equipmentType:'PRIMERA', relevance:2},
+    { id: 1, name: 'Gorra oficial León Andino FC', price: 7, category: 'Accesorios', imageUrl: 'assets/store/gorra.jpg', sizeOptions: ['XS', 'S', 'M', 'L', 'XL'], description: 'Gorra oficial temprada 2024-2027', genre:'A',equipmentType:'PRIMERA', relevance:1},
+    { id: 2, name: 'Camiseta Primera Equipación', price: 15, category: 'Camisetas', imageUrl: 'assets/store/camisetas-padres.jpg', sizeOptions: ['XS', 'S', 'M', 'L', 'XL'], description: 'Camiseta para papitos 2024-2027', genre:'A',equipmentType:'PRIMERA', relevance:2},
     
   ];
   getProducts(): Product[] {

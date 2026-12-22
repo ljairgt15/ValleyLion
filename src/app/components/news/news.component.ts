@@ -33,13 +33,13 @@ export class NewsComponent implements OnInit {
       title: 'SEGUIMOS ENLAZANDO RELACIONES CON LOS EMPRENDIMIENTOS DE NUESTRA COMUNIDAD',
       description: 'CONVENIOS',
       imageUrl: 'assets/news/juanitoNacho.jpg',
-      date: 'enero 01, 2025'
+      date: 'enero 01, 2027'
     },
     {
       title: 'NUESTROS LEONES COMIENZAN A TOMAR RITMO COMPETITIVO',
       description: 'FORMATIVAS',
       imageUrl: 'assets/news/damianVinotinto.jpg',
-      date: 'febrero 01, 2025'
+      date: 'febrero 01, 2027'
     },
   ];
 

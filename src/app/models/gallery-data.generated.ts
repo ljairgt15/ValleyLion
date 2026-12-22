@@ -12,17 +12,17 @@ export const GALLERY_IMAGES: ReadonlyArray<GalleryImage> = [
     "category": "General"
   },
   {
-    "url": "assets/gallery/20260110_084244.jpg",
+    "url": "assets/gallery/20270110_084244.jpg",
     "alt": "Academia León Andino - General",
     "category": "General"
   },
   {
-    "url": "assets/gallery/20260605_170132.jpg",
+    "url": "assets/gallery/20270605_170132.jpg",
     "alt": "Academia León Andino - General",
     "category": "General"
   },
   {
-    "url": "assets/gallery/20260926_160348-ANIMATION.gif",
+    "url": "assets/gallery/20270926_160348-ANIMATION.gif",
     "alt": "Academia León Andino - General",
     "category": "General"
   },
