@@ -1,7 +1,7 @@
 .section-header h2 {
     font-size: 2.5rem;
     font-weight: bold;
-    color: #0B3873;
+    color: #0f212f;
   }
   
   .section-header p {
@@ -16,7 +16,7 @@
   
   .card-title {
     font-size: 1.5rem;
-    color: #0B3873;
+    color: #0f212f;
   }
   
   .card-text {
@@ -32,7 +32,7 @@
   }
   
   #call-to-action {
-    background-color: #0B3873;
+    background-color: #0f212f;
     color: #fff;
     width: 100%;
     padding: 40px 0;
@@ -53,7 +53,7 @@
     margin: 0 auto;
   }
   #call-to-action a {
-    background-color: #F5E009 ;
+    background-color: #55bac9 ;
   }
 
 

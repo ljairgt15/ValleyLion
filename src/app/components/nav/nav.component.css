@@ -5,15 +5,15 @@
   
   .navbar-custom .navbar-brand,
   .navbar-custom .nav-link {
-    color: #0B3873;
+    color: #0f212f;
   }
   
   .navbar-custom .nav-link:hover {
-    color: #F5E009;
+    color: #55bac9;
   }
   
   .navbar-custom .navbar-toggler {
-    border-color: #0B3873;
+    border-color: #0f212f;
   }
   
   .navbar-custom .navbar-toggler-icon {
@@ -21,7 +21,7 @@
   }
   
   .navbar-custom .nav-item.active .nav-link {
-    color: #F5E009;
+    color: #55bac9;
     /* Texto azul oscuro para el enlace activo */
   }
   

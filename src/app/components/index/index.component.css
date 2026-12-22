@@ -100,7 +100,7 @@
   
   .highlight {
     background-color: transparent;
-    color: #F5E009;
+    color: #55bac9;
     /* Azul oscuro */
   }
   
@@ -111,7 +111,7 @@
     width: 100%;
     height: 100vh;
     /*background: url('/assets/index/cesped.jpg') center/cover no-repeat;*/
-       background: #0b3873;
+       background: #0f212f;
 
   }
   

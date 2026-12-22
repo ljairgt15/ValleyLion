@@ -15,7 +15,7 @@
   }
   
   .contact-form h2, .contact-info h2 {
-    color: #0B3873;
+    color: #0f212f;
   }
   
   .form-group {
@@ -31,7 +31,7 @@
   }
   
   .btn-primary {
-    background-color: #0B3873;
+    background-color: #0f212f;
     border: none;
     color: #fff;
     padding: 10px 20px;
@@ -64,5 +64,5 @@
   
   .card-text {
     font-size: 14px;
-    color: #0B3873;  /* Utiliza uno de los colores de tu paleta */
+    color: #0f212f;  /* Utiliza uno de los colores de tu paleta */
   }
