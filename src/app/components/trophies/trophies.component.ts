@@ -9,14 +9,6 @@ import { Title } from 'src/app/models/title';
 export class TrophiesComponent implements OnInit {
   titles: Title[] = [
     {
-      name: 'Liga Parroquial Puembo',
-      position:'CAMPEÓN',
-      rivals:6,
-      dates: ['Enero 2023'],
-      category: 'U12',
-      imageUrl: 'assets/logo.png',
-    },
-    {
       name: 'Torneo Castro Loaiza',
       position:'SUBCAMPEÓN',
       rivals:8,
@@ -60,7 +52,40 @@ export class TrophiesComponent implements OnInit {
       category: 'U10',
       imageUrl: 'assets/trophies/3-sub10-oyam.jpg',
 
-    }
+    },
+        {
+      name: 'Liga Parroquial Puembo',
+      position:'CAMPEÓN',
+      rivals:6,
+      dates: ['Enero 2023'],
+      category: 'U12',
+      imageUrl: 'assets/logo.png',
+    },
+    {
+      name: 'Liga Oyambarillo',
+      position:'CAMPEÓN COPA PLATA',
+      rivals:8,
+      dates: ['Marzo 2026'],
+      category: 'U12',
+      imageUrl: 'assets/logo.png',
+    },
+        {
+      name: 'Torneo Nacional AV25',
+      position:'TERCER LUGAR',
+      rivals:8,
+      dates: ['Agosto 2026'],
+      category: 'U12',
+      imageUrl: 'assets/logo.png',
+    },
+    {
+      name: 'Titaniums Kid Apertura',
+      position:'CAMPEÓN COPA BRONCE',
+      rivals:6,
+      dates: ['Marzo 2026'],
+      category: 'U18',
+      imageUrl: 'assets/logo.png',
+    },
+    
   ];
 
   constructor() { }
